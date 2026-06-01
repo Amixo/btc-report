@@ -1,0 +1,456 @@
+{
+  "ath": 126200,
+  "stat_levels": {
+    "pivot": "$74,191",
+    "floor": "$72,467",
+    "demand": "$59.8–61.6k"
+  },
+  "bias": [
+    {
+      "tf": "Monthly · Bias",
+      "state": "neut",
+      "label": "NEUTRAL-TO-BEAR",
+      "text": "Short MA stack lost; long stack (SMA50 58.9k / EMA50 65.9k) holds. Lean short, no naked swing longs."
+    },
+    {
+      "tf": "Weekly · Setup",
+      "state": "bear",
+      "label": "BEAR — SELL RALLIES",
+      "text": "Confirmed lower-high/lower-low chain, relief bounce fading. Pivot 74,191."
+    },
+    {
+      "tf": "Daily · Trigger",
+      "state": "bear",
+      "label": "BEAR — COILED",
+      "text": "All 8 MAs overhead, RSI 37, volatility squeeze. Trade the break of 72,467 / 73,777."
+    }
+  ],
+  "frame_levels": {
+    "monthly": [
+      {
+        "price": 126200,
+        "label": "ATH 126.2k",
+        "role": "res"
+      },
+      {
+        "price": 91263,
+        "label": "SMA20 91.3k",
+        "role": "res"
+      },
+      {
+        "price": 73777,
+        "label": "Pivot 73.8k",
+        "role": "pivot"
+      },
+      {
+        "price": 63000,
+        "label": "Primary ~63k",
+        "role": "entry"
+      },
+      {
+        "price": 54000,
+        "label": "Invalidation 54k",
+        "role": "inval"
+      }
+    ],
+    "weekly": [
+      {
+        "price": 126200,
+        "label": "ATH 126.2k",
+        "role": "res"
+      },
+      {
+        "price": 82850,
+        "label": "Supply 82.9k",
+        "role": "res"
+      },
+      {
+        "price": 74191,
+        "label": "Pivot 74.2k",
+        "role": "pivot"
+      },
+      {
+        "price": 63000,
+        "label": "Primary ~63k",
+        "role": "entry"
+      },
+      {
+        "price": 61626,
+        "label": "200W SMA 61.6k",
+        "role": "dem"
+      },
+      {
+        "price": 54000,
+        "label": "Invalidation 54k",
+        "role": "inval"
+      }
+    ],
+    "daily": [
+      {
+        "price": 82850,
+        "label": "Supply 82.9k",
+        "role": "res"
+      },
+      {
+        "price": 76819,
+        "label": "MA wall 76.8k",
+        "role": "res"
+      },
+      {
+        "price": 74191,
+        "label": "Pivot 74.2k",
+        "role": "pivot"
+      },
+      {
+        "price": 72467,
+        "label": "Floor 72.5k",
+        "role": "sup"
+      },
+      {
+        "price": 68420,
+        "label": "Support 68.4k",
+        "role": "sup"
+      },
+      {
+        "price": 61626,
+        "label": "Demand 61.6k",
+        "role": "dem"
+      }
+    ]
+  },
+  "accum_zones": [
+    {
+      "low": 60000,
+      "high": 73000,
+      "label": "Front block · 52%",
+      "role": "accum"
+    },
+    {
+      "low": 54000,
+      "high": 60000,
+      "label": "Golden pocket · 23%",
+      "role": "golden"
+    },
+    {
+      "low": 30000,
+      "high": 54000,
+      "label": "Deep reserve · 25%",
+      "role": "deep"
+    }
+  ],
+  "analysis": {
+    "intro_html": "Same story at three speeds: a <b>confirmed daily + weekly downtrend nested inside a macro uptrend that is bent but not yet broken.</b> Five of six analytical lenses read bear (avg confidence ~0.69); the two volatility/volume lenses are neutral and flag a <b>coiled pre-expansion squeeze, not a bottom.</b>",
+    "cards": [
+      {
+        "title": "Monthly — bias",
+        "tag": "Neutral-Bear",
+        "tagc": "neut",
+        "bullets": [
+          "<b>Short structure lost, long held:</b> −19% under SMA20 (91,263); but +25% above SMA50 (58,859) and +12% above EMA50 (65,858).",
+          "May = decisive <b>lower high</b>, 4th red month in 5. RSI 47.3 — neutral, <b>not</b> oversold.",
+          "MACD bear-crossed but both lines still positive; histogram only marginally improving.",
+          "Volume 0.61× average — distribution done, but <b>no capitulation, no demand rebuild.</b>",
+          "<b>Cycle:</b> −41.6% is deeper than a typical mid-bull dip (~30%) yet far shallower than real bear bottoms (2018 −84%, 2022 −77%)."
+        ]
+      },
+      {
+        "title": "Weekly — setup",
+        "tag": "Downtrend",
+        "tagc": "bear",
+        "bullets": [
+          "<b>Bearish EMA stack</b> (12&lt;21&lt;50); price below SMA20/50/100, holding only above rising EMA200 (68,409) / SMA200 (61,626).",
+          "Clean <b>lower-high / lower-low</b> chain 82,850 → 77,069 → 73,732; invalidates only on a weekly close above 82,850.",
+          "<b>Key nuance:</b> MACD histogram positive (+1,724) but rolling over, both lines below zero — a <b>fading bounce, not a reversal.</b>",
+          "Tape confirms: +10.4/+4.6/+6.6% run gave way to −5.8/−0.5/−4.3%. RSI 42.6.",
+          "<b>Pivot = 74,191</b> (weekly SMA20 = Bollinger mid)."
+        ]
+      },
+      {
+        "title": "Daily — trigger",
+        "tag": "Coiled · most bearish TF",
+        "tagc": "bear",
+        "full": true,
+        "bullets": [
+          "<b>All 8 MAs sit above price.</b> Lone bullish thread: SMA100 (73,182), 0.7% under spot. RSI 37.1 — near but not oversold; no bullish divergence.",
+          "<b>The squeeze:</b> ATR just 2.5%, Bollinger width 11.3%, volume 33% of average. ATR term structure backwardated (2.5% / 9.6% / 21.7%) = front-end vol crushed → energy storage that resolves directionally.",
+          "<b>Release lines:</b> 73,777 (up) / 72,467–72,512 (down)."
+        ]
+      }
+    ],
+    "confluence": [
+      {
+        "role": "piv",
+        "zone": "<b>Decision pivot</b>",
+        "price": "73,724–74,191",
+        "stacks": "Swing pivot 73,777 (M/W/D) · weekly SMA20=BB-mid · daily SMA100 just below",
+        "note": "Coin-flip — trade the break"
+      },
+      {
+        "role": "res",
+        "zone": "First supply",
+        "price": "75,332–77,258",
+        "stacks": "Weekly EMA12 · daily EMA12/21/50 · daily SMA20/50",
+        "note": "Prime sell-rally rejection"
+      },
+      {
+        "role": "res",
+        "zone": "Second supply",
+        "price": "82,850–84,738",
+        "stacks": "Monthly high / weekly swing · monthly EMA12 · weekly EMA50",
+        "note": "Weekly close above = bull flip"
+      },
+      {
+        "role": "sup",
+        "zone": "Intermediate support",
+        "price": "66,835–68,420",
+        "stacks": "Daily swing 68,420 · weekly EMA200 · cluster 67.4/66.8/65k",
+        "note": "Transit shelf"
+      },
+      {
+        "role": "dem",
+        "zone": "<b>Major demand</b>",
+        "price": "59,783–61,626",
+        "stacks": "Weekly BB-lower · 60k round (M+W) · monthly BB-lower · weekly SMA200",
+        "note": "Institutional shelf (~−52%)"
+      },
+      {
+        "role": "dem",
+        "zone": "Deep support",
+        "price": "49,000 / 32,917",
+        "stacks": "Monthly swings",
+        "note": "Only if cycle breaks (monthly &lt;60k)"
+      }
+    ],
+    "regime_html": "Confirmed daily + weekly downtrend nested inside a bent-but-not-broken macro uptrend (monthly transitional). RSI ladder ordered bearish by speed (M 47.3 &gt; W 42.6 &gt; D 37.1), <b>none oversold</b>, volume below average on all three frames at once (0.61× / 0.67× / 0.33×) — room to fall, and <b>no confirmed capitulation anywhere.</b> Bias is mechanically <b>short</b> until a weekly close above 76,000 (→ neutral) or 82,850 (→ bullish); converts to confirmed bear on a weekly close below 68,409 then 61,626; macro dies on a monthly close below 60,000."
+  },
+  "today": {
+    "intro_html": "Spot sits at the <b>lower edge</b> of the decision zone. Pick <b>ONE</b> of the two shorts — they're the same bet. The long is a small, earned counter-trend play.",
+    "setups": [
+      {
+        "cls": "short",
+        "title": "A · Scalp short the breakdown",
+        "horizon": "Daily horizon",
+        "rows": [
+          [
+            "Trigger",
+            "Daily close &lt; 72,467"
+          ],
+          [
+            "Entry",
+            "72,350"
+          ],
+          [
+            "Stop",
+            "close &gt; 74,300"
+          ],
+          [
+            "Size (0.5%, halved)",
+            "~0.19 BTC"
+          ],
+          [
+            "Targets",
+            ""
+          ]
+        ],
+        "chips": [
+          [
+            "T1 68,420 +2.0R",
+            "g"
+          ],
+          [
+            "T2 66,835 +2.8R",
+            "g"
+          ],
+          [
+            "trail 61,626",
+            "g"
+          ]
+        ]
+      },
+      {
+        "cls": "short",
+        "title": "B · Swing short the rejection",
+        "horizon": "Weekly horizon · cleaner R:R",
+        "rows": [
+          [
+            "Trigger",
+            "reject 75,332–77,258"
+          ],
+          [
+            "Entry",
+            "75,900"
+          ],
+          [
+            "Stop",
+            "79,560 / wk close &gt;78,080"
+          ],
+          [
+            "Size (0.5%)",
+            "~0.137 BTC"
+          ],
+          [
+            "Targets",
+            ""
+          ]
+        ],
+        "chips": [
+          [
+            "T 68,420 +2.0R",
+            "g"
+          ],
+          [
+            "66,835 +2.5R",
+            "g"
+          ],
+          [
+            "61,626 +3.9R",
+            "g"
+          ]
+        ]
+      },
+      {
+        "cls": "long",
+        "title": "C · Tactical long the reclaim",
+        "horizon": "Counter-trend · small · B-grade",
+        "rows": [
+          [
+            "Trigger",
+            "Daily close &gt; 74,191"
+          ],
+          [
+            "Entry",
+            "74,300"
+          ],
+          [
+            "Stop",
+            "close &lt; 72,400"
+          ],
+          [
+            "Size (0.5%, halved)",
+            "~0.13 BTC"
+          ],
+          [
+            "Targets",
+            ""
+          ]
+        ],
+        "chips": [
+          [
+            "T1 76,819 +1.3R",
+            "r"
+          ],
+          [
+            "78,080 +2.0R",
+            "r"
+          ],
+          [
+            "81,172 runner",
+            "r"
+          ]
+        ]
+      }
+    ],
+    "net_html": "Sell the 72,467 breakdown <b>or</b> the 75–77k rejection — not both. Buy only a volume-confirmed daily close above 74,191 (tiny). Flat inside 73.7–74.2k. Short bias until a weekly close above 76,000. Half size, plan −1.5% per stopped trade, hard-flatten the book at −6%/24h."
+  },
+  "cycle": {
+    "primary": "$60,000–$64,000",
+    "avg": "~$64k",
+    "invalidation": "monthly close < $54k",
+    "window": "2026 H2 → 2027 · peak 2029",
+    "ev_target": "~$160k",
+    "ladder": [
+      [
+        "S0",
+        "~$73.7k (spot)",
+        "8%",
+        "“low may already be in” starter",
+        "Market now"
+      ],
+      [
+        "Z1",
+        "$69k–$73k",
+        "10%",
+        "0.5 fib $70,838 / $70k round",
+        "GTC limit ~$71k"
+      ],
+      [
+        "Z2",
+        "$64k–$69k",
+        "16%",
+        "200d-SMA discount · prior-ATH $69k support",
+        "GTC limit ~$66.5k"
+      ],
+      [
+        "Z3",
+        "$60k–$64k",
+        "18%",
+        "200W SMA $61.6k + power-law −1σ + $60k + BB-low",
+        "GTC limit ~$62k"
+      ],
+      [
+        "Z4",
+        "$56k–$60k",
+        "14%",
+        "Golden pocket · 0.618 fib $57,772 · Mayer ~0.73",
+        "Signal-gated"
+      ],
+      [
+        "Z5",
+        "$52k–$56k",
+        "9%",
+        "0.65 fib $54,229 · Mayer ~0.68",
+        "Signal-gated"
+      ],
+      [
+        "Z6",
+        "$44k–$52k",
+        "13%",
+        "0.702 fib $48,472 · capitulation reserve",
+        "Gated"
+      ],
+      [
+        "Z7",
+        "$30k–$44k",
+        "12%",
+        "−72% to −78% recession low",
+        "Gated"
+      ]
+    ],
+    "primary_row": 3,
+    "targets": [
+      [
+        "Lower-high / returns die",
+        "$95k–$118k",
+        "0.75–0.94×",
+        "~20%",
+        "no real new ATH",
+        "bear"
+      ],
+      [
+        "Bear · prior-ATH retest",
+        "$118k–$140k",
+        "0.94–1.11×",
+        "~20%",
+        "2027–2028",
+        "bear"
+      ],
+      [
+        "BASE · modest new ATH",
+        "$150k–$185k",
+        "1.19–1.47×",
+        "~38%",
+        "peak Q2–Q4 2029",
+        "base"
+      ],
+      [
+        "Bull · channel intact",
+        "$200k–$250k",
+        "1.6–2.0×",
+        "~22%",
+        "late-2029 / 2030",
+        "bull"
+      ]
+    ]
+  },
+  "asof": null
+}

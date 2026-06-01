@@ -1,0 +1,9 @@
+# scratch screenshots / QA artifacts
+_*.png
+_*.html
+__pycache__/
+*.pyc
+.DS_Store
+
+# local Claude Code state
+.claude/
