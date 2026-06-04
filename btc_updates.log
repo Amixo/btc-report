@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-04 | spot $71,960 (stale Jun-01) | drawdown -43.0% | bias neut/bear/bear | FETCH FAILED: Binance 403 on both attempts; btc_analysis.json unchanged
