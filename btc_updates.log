@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-06 | spot $71,960 | drawdown -43.0% | bias neut/bear/bear | broke 72,467 floor; daily RSI 31.8 near oversold, pivot reset to 73,102 (weekly SMA20)
