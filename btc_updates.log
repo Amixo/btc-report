@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-10 | spot $71960 (stale 2026-06-01) | drawdown -43.0% | bias M:neut W:bear D:bear | DATA FETCH FAILED — Binance blocked by network policy (host not in allowlist); btc_analysis.json unchanged
