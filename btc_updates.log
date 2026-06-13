@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-13 | FAILED — Binance 403 Forbidden on all endpoints (data-api.binance.vision + api.binance.com); pipeline halted after retry; btc_analysis.json not updated
