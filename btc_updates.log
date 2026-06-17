@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-17 | spot N/A | drawdown N/A | bias N/A | FETCH FAILED: Binance data-api.binance.vision returned HTTP 403 on all endpoints; no data updated
