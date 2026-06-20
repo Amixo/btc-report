@@ -1,1 +1,2 @@
 2026-06-01 | spot $71822 | initial baseline (refactor to data-driven btc_analysis.json) | bias M:neut W:bear D:bear
+2026-06-20 | spot n/a | drawdown n/a | bias n/a | FAILED: Binance API 403 Forbidden — environment network policy blocks data-api.binance.vision; analysis and report unchanged
